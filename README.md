@@ -110,7 +110,7 @@ API docs → http://localhost:8000/docs
 
 ```bash
 # New terminal — from project root
-cd frontend
+
 
 # Install Node dependencies
 npm install
