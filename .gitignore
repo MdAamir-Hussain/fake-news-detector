@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
+dist/
+
+# Models (optional - commit if < 50MB)
+# models/best_model.joblib
+
+# Data
+data/SMSSpamCollection
+
+# OS
+.DS_Store
+Thumbs.db
